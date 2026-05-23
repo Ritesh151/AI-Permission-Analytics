@@ -1,0 +1,17 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #f5f7fb;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  width: calc(100vw - 240px);
+  height: 100vh;
+  margin-left: 240px;
+  overflow: hidden;
+  background: #f5f7fb;
+}

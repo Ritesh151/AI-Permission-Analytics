@@ -1,0 +1,30 @@
+.filters-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.filters-bar-left {
+  flex: 1;
+  min-width: 520px;
+}
+
+.filters-bar-right {
+  width: 360px;
+}
+
+@media (max-width: 1100px) {
+  .filters-bar {
+    flex-direction: column;
+  }
+
+  .filters-bar-left {
+    min-width: 0;
+  }
+
+  .filters-bar-right {
+    width: 100%;
+  }
+}

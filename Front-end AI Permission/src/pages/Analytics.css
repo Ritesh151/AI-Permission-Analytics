@@ -1,0 +1,19 @@
+.analytics {
+  padding: 20px;
+}
+
+.analytics h2 {
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.analytics-placeholder {
+  font-size: 16px;
+  color: #666;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+}
